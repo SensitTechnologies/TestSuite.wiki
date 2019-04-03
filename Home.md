@@ -56,16 +56,3 @@ Features necessary for the first iteration are highlighted in bold.
   * [x] DUT information (model, range, available tests).
   * [x] Test information (variables, setpoints).
   * [ ] Provide a GUI to edit settings.
-
-## Requirements
-* [Visual Studio 2017](https://visualstudio.microsoft.com) or later (Community
-  edition is free for open source projects!)
-* Microsoft .NET Framework 4.7.2 - If Visual Studio is already installed but the
-  correct framework is not, run the Visual Studio Installer, navigate to
-  *Individual Components* and select the appropriate framework.
-* [Keysight IO Libraries Suite](https://www.keysight.com/en/pd-1985909/io-libraries-suite)
-  - VISA drivers necessary to communicate with Keysight/Agilent instruments.
-  You could also use the National Instruments VISA drivers.
-* [Keysight Command Expert](https://www.keysight.com/en/pd-2036130/command-expert)
-  - used to install necessary Agilent dll.  See included help file for
-  instructions to install dependencies for specific instruments.
