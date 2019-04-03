@@ -1,1 +1,1 @@
-Welcome to the Semsit TestSuite wiki!
+Welcome to the Sensit TestSuite wiki!
