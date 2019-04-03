@@ -6,7 +6,7 @@ Building this project requires the following to be installed on your computer.  
   *Individual Components* and select the appropriate framework.
 * [Keysight IO Libraries Suite](https://www.keysight.com/en/pd-1985909/io-libraries-suite)
   - VISA drivers necessary to communicate with Keysight/Agilent instruments.
-  - The plan is to eventually replace the Keysight libraries with a generic VISA driver (i.e. the [Kelary NuGet package](https://www.nuget.org/packages/Kelary.Ivi.Visa/), so users and developers don't have to do a third-party installation to get this project to build.
+  - The plan is to eventually replace the Keysight libraries with a generic VISA driver (i.e. the [Kelary NuGet package](https://www.nuget.org/packages/Kelary.Ivi.Visa/)), so users and developers don't have to do a third-party installation to get this project to build.
   - The National Instruments VISA drivers may, in theory, allow this project to build.  But that hasn't been tested.
 * [Keysight Command Expert](https://www.keysight.com/en/pd-2036130/command-expert)
   - used to install necessary Agilent dll.  See included help file for  instructions to install dependencies for specific instruments.
