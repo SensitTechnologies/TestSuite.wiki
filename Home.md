@@ -1,4 +1,4 @@
-Welcome to the Sensit TestSuite wiki!
+Welcome to the Sensit TestSuite wiki!  Here you will find a user manual for each application within the suite, as well as design notes about how the source code is organized.
 
 ## Development Plan
 The software suite is organized into several projects:
