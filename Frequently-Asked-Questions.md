@@ -14,3 +14,6 @@
 	  * Navigate to the "Build" tab.
 	  * Set the Configuration to "Remote Debug".
 	  * Set the output path to a network-accessible folder on the remote machine.
+	  * Navigate to the "Debug" tab.
+	  * Set the Working directory to match the network-accessible folder chosen in the "Build" tab.
+	  * Check the "Use remote machine" checkbox and set the port to "PC_NAME:4024", where PC_NAME is the name of the remote machine, and the number is the port chosen in Visual Studio Remote Debugger (4024 is the default).  If you run the Visual Studio Remote Debugger on the target machine, it will display the port in the Description field.
