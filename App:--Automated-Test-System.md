@@ -10,16 +10,20 @@ To set up this test, you'll need to have two [Cole-Parmer Mass Flow Controllers 
 To set up this test in the automated test app, define the following devices in the "Devices" tab:
 * a mass flow controller called "Carbon Monoxide"
 * a mass flow controller called "Air"
+
 Once the devices are defined, select a serial port for each device.  The app automatically populates a dropdown control with all the serial ports available on the computer.
 
 Then define the following events in the "Events" tab:
-* Set **Air** mass flow to **300 sccm** for **180 seconds**.
-* Set **Carbon Monoxide** mass flow to **150 sccm** for **0 seconds**.
-* Set **Air** mass flow to **150 sccm** for **180 seconds**.
-* Set **Carbon Monoxide** mass flow to **300 sccm** for **0 seconds**.
-* Set **Air** mass flow to **0 sccm** for **180 seconds**.
+* Set **_Air_** mass flow to **_300 sccm_** for **_180 seconds_**.
+* Set **_Carbon Monoxide_** mass flow to **_150 sccm_** for **_0 seconds_**.
+* Set **_Air_** mass flow to **_150 sccm_** for **_180 seconds_**.
+* Set **_Carbon Monoxide_** mass flow to **_300 sccm_** for **_0 seconds_**.
+* Set **_Air_** mass flow to **_0 sccm_** for **_180 seconds_**.
+
 Note that the duration of each event is how long the program should wait before executing the next event, so events that should happen at the same time (such as setting mass flow on multiple devices) have a duration of 0 seconds.
 
 On the "Log" tab, click Browse to select a filename.  This will be a CSV file with data from the mass flow controllers.
+
+If we wanted the test to repeat over and over (until stopped manually), we could set enable **_Repeat_**.  For this example, we'll leave it set on **_No_**, which means the events will only execute once.
 
 Finally, click "Start", then wait for the test to complete.
