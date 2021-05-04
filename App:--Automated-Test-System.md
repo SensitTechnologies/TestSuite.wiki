@@ -22,6 +22,8 @@ Then define the following events in the "Events" tab:
 
 Note that the duration of each event is how long the program should wait before executing the next event, so events that should happen at the same time (such as setting mass flow on multiple devices) have a duration of 0 seconds.
 
+To save this test so it can be used again in the future, click _File -> Sava As_.
+
 On the "Log" tab, click Browse to select a filename.  This will be a CSV file with data from the mass flow controllers.
 
 If we wanted the test to repeat over and over (until stopped manually), we could set enable **_Repeat_**.  For this example, we'll leave it set on **_No_**, which means the events will only execute once.
