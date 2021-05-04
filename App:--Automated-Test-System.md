@@ -1,0 +1,1 @@
+The automated test system app (formerly called the "Calibration app") can control a variety of equipment and send commands at intervals chosen by the user.  It's best use is for controlling lab equipment such as mass flow controllers, power supplies, etc.
