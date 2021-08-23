@@ -13,3 +13,16 @@ The project is organized to facilitate rapid testing of the project itself.
 * Whenever possible, each class is to have its own unit test (ok...that part is still in progress).
 * Each piece of supported test equipment is to have its own GUI project which can test its performance.
 * Within the Automated Test App, a "simulator" can be chosen as the device under test which will provide dummy data, and any variable, rather than being gathered from a physical piece of equipment, can be provided by setting a "manual" test equipment option.  This allows any test to be run with any combination of virtual or real equipment and data.
+
+## Features
+* Interface to a variety of devices/equipment.
+  * [x] "manual" device (which prompts operator to enter values)
+  * [x] "simulator" (which makes up dummy values)
+  * [x] **Generic Serial device** (send a definable, get a response)
+  * [x] **Cole-Parmer Mass Flow Controller**
+  * [ ] Temperature Controller/Chamber
+* Support a variety of communication protocols.
+  * [x] **Serial port**
+  * [x] **SCPI**
+* Record test data for further analysis.
+  * [x] **CSV**
