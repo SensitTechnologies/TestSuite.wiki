@@ -1,7 +1,7 @@
 * Why do I get a signing error when I build?
   * The applications are written for click-once deployment.  After building,
     you'll need to generate private keys.
-* Why does Sensit.App.Calibration have a "Remote Debug" build configuration?
+* Why does Sensit.App.Automate have a "Remote Debug" build configuration?
   * The calibration app is often used with a variety of test equipment, and so
     it's convenient to have a way to debug on a remote system.  This configuration
 	has custom build and debug properties for a remote PC.
