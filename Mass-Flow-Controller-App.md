@@ -1,4 +1,4 @@
-Per the development plan, the Test Suite contains utility apps for standalone operation/testing of automated equipment.  The mass flow application (Sensit.App.MassFlow) is one of these apps, and is designed to interface with [Cole-Parmer Mass Flow Controllers for Gas](https://www.coleparmer.com/p/cole-parmer-mass-flow-controllers-for-gas/43456).
+The mass flow application (Sensit.App.MassFlow) interfaces with [Cole-Parmer Mass Flow Controllers for Gas](https://www.coleparmer.com/p/cole-parmer-mass-flow-controllers-for-gas/43456).
 
 # User Manual
 
