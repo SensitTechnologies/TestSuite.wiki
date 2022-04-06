@@ -1,5 +1,4 @@
-The Datalogger application is designed to log data from devices that can be polled via a serial port.
-Note:  A new release with more features (more port settings, ability to stop automatically) is in the works, so the current installer doesn't match the source code!
+The Datalogger application (Sensit.App.Log) is designed to log data from devices that can be polled via a serial port.  Note:  A new release with more features (more port settings, ability to stop automatically) is in the works, so the current installer doesn't match the source code!
 
 # User Manual
 
