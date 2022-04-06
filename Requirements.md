@@ -1,4 +1,3 @@
 Building this project requires the following to be installed on your computer.  The apps are written in C# and use WinForms, so they work in a Microsoft Windows environment, but can also run on .
 * [Microsoft Visual Studio](https://visualstudio.microsoft.com) (Community edition is free for open source projects!)
-* Microsoft .NET 6.0 - If Visual Studio is already installed but the correct .NET version is not, run the _Visual Studio Installer_, navigate to
-  _Individual Components_ and select the appropriate framework to install.  Or feel free to upgrade to the latest framework, then submit a pull request.
+* Microsoft .NET 6.0 - If Visual Studio is already installed but the correct .NET version is not, run the _Visual Studio Installer_, navigate to _Individual Components_ and select the appropriate framework to install.  Or feel free to upgrade to the latest framework, then submit a pull request.
