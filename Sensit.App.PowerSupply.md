@@ -3,7 +3,7 @@ The Power Supply App (Sensit.App.PowerSupply) controls a [GPD-Series DC Power Su
 # User Manual
 
 ## Hardware
-GPD-Series Power Supplies use a standard serial port to communicate.  No other hardware is required.
+GPD-Series Power Supplies use a USB A-to-B cable, and then enumerate as a standard serial port to communicate.  No other hardware is required.
 
 ## Connecting to the Power Supply
 After starting the app, the Serial Port section will auto-populate with known serial ports on the PC.  Select one, then click the **Open** radio button.  The app will attempt to open the serial port, and will enable the power supply controls if connection succeeds.  Clicking the **Close** radio button will close the serial port.
