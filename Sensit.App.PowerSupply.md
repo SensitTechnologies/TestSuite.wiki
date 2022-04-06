@@ -1,0 +1,1 @@
+The Power Supply App (Sensit.App.PowerSupply) controls a [GPD-Series D.C. Power Supply](https://www.gwinstek.com/en-global/products/detail/GPD-Series).
