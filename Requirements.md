@@ -1,4 +1,4 @@
-Building this project requires the following to be installed on your computer.  The apps are written in C# and use WinForms, so they work in a Microsoft Windows environment, but if you can get these prerequisites (or their equivalents) to run in Mac or Linux, then that could work too.
+Building this project requires the following to be installed on your computer.  The apps are written in C# and use WinForms, so they work in a Microsoft Windows environment, but can also run on .
 * [Microsoft Visual Studio](https://visualstudio.microsoft.com) (Community edition is free for open source projects!)
-* Microsoft .NET Framework 4.8 - If Visual Studio is already installed but the correct framework is not, run the _Visual Studio Installer_, navigate to
+* Microsoft .NET 6.0 - If Visual Studio is already installed but the correct .NET version is not, run the _Visual Studio Installer_, navigate to
   _Individual Components_ and select the appropriate framework to install.  Or feel free to upgrade to the latest framework, then submit a pull request.
