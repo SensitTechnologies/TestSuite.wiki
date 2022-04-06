@@ -1,4 +1,4 @@
-Per the development plan, the Test Suite contains utility apps for standalone operation/testing of automated equipment. The gas mixing application (Sensit.App.GasMixer) is one of these apps, and is designed to interface with two [Cole-Parmer Mass Flow Controllers for Gas](https://www.coleparmer.com/p/cole-parmer-mass-flow-controllers-for-gas/43456).
+The gas mixing application (Sensit.App.GasMixer) is a utility for standalone operation/testing of two [Cole-Parmer Mass Flow Controllers for Gas](https://www.coleparmer.com/p/cole-parmer-mass-flow-controllers-for-gas/43456).
 
 # User Manual
 
