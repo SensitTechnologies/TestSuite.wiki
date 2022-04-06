@@ -18,11 +18,14 @@ The project is organized to facilitate rapid testing of the project itself.
 * Interface to a variety of devices/equipment.
   * [x] "manual" device (which prompts operator to enter values)
   * [x] "simulator" (which makes up dummy values)
-  * [x] **Generic Serial device** (send a definable, get a response)
-  * [x] **Cole-Parmer Mass Flow Controller**
+  * [x] Generic serial device (send a message, get a response)
+  * [x] [Mass Flow Controller](https://www.coleparmer.com/p/masterflex-mass-flowmeter-controllers-for-gas/43456)
+  * [x] [DC Power Supply](https://www.gwinstek.com/en-global/products/detail/GPD-Series)
   * [ ] Temperature Controller/Chamber
 * Support a variety of communication protocols.
-  * [x] **Serial port**
-  * [x] **SCPI**
+  * [x] Serial port
+  * [x] SCPI
+  * [ ] MODBUS
 * Record test data for further analysis.
-  * [x] **CSV**
+  * [x] CSV
+  * [ ] Database
