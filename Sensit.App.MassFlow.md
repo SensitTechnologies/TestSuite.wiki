@@ -1,4 +1,4 @@
-The mass flow application (Sensit.App.MassFlow) controls a [Cole-Parmer Mass Flow Controller for Gas](https://www.coleparmer.com/p/cole-parmer-mass-flow-controllers-for-gas/43456).
+The mass flow application (Sensit.App.MassFlow) controls an [Alicat MC-Series Mass Flow Controller](https://www.alicat.com/models/mc-series-gas-mass-flow-controllers/).
 
 # User Manual
 
