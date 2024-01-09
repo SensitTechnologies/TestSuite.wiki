@@ -20,12 +20,12 @@ Within the Automated Test App, a "simulator" can be chosen as the device under t
   * [x] Generic serial device (send a message, get a response)
   * [x] [Mass Flow Controller](https://www.alicat.com/models/mc-series-gas-mass-flow-controllers/)
   * [x] [DC Power Supply](https://www.gwinstek.com/en-global/products/detail/GPD-Series)
-  * [ ] Temperature Controller/Chamber
+  * [ ] [Temperature Controller/Chamber](https://www.cszindustrial.com/portals/1/pdf/EZT570S_User_Manual_RevD.pdf)
   * [ ] [KTA-223](https://oceancontrols.com.au/KTA-223.html) and [KTA-223](https://oceancontrols.com.au/KTA-225.html) Arduino-based DAC
 * Support a variety of communication protocols.
   * [x] Serial port
   * [x] SCPI
-  * [ ] MODBUS
+  * [X] MODBUS
 * Record test data for further analysis.
   * [x] CSV
   * [ ] Database
