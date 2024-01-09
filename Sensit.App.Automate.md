@@ -5,7 +5,7 @@ The calibration app defines a test as a series of _devices_, which are equipment
 # Example
 Suppose we want to test a carbon monoxide sensor to see how accurate it is.  For this, we need to mix carbon monoxide and air in various quantities .  We'll use two mass flow meters; one for air and the other for carbon monoxide.  If we have a bottle of normal air, and a bottle of 100 ppm carbon monoxide, we might do a test where we apply 0, 50, and 100 ppm carbon monoxide at 300 sccm to our sensor for 3 minutes each and record its response.
 
-To set up this test, you'll need to have two [Cole-Parmer Mass Flow Controllers for Gas](https://www.coleparmer.com/p/cole-parmer-mass-flow-controllers-for-gas/43456).  Alternatively, there is a device called "Simulator" that can be used if you'd like to just see the program running and make a sample logfile.
+To set up this test, you'll need to have two [Alicat MC-Series Mass Flow Controllers](https://www.alicat.com/models/mc-series-gas-mass-flow-controllers/).  Alternatively, there is a device called "Simulator" that can be used if you'd like to just see the program running and make a sample logfile.
 
 To set up this test in the automated test app, define the following devices in the "Devices" tab:
 * a mass flow controller called "Carbon Monoxide"
