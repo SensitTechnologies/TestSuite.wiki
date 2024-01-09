@@ -18,7 +18,7 @@ Within the Automated Test App, a "simulator" can be chosen as the device under t
   * [x] "manual" device (which prompts operator to enter values)
   * [x] "simulator" (which makes up dummy values)
   * [x] Generic serial device (send a message, get a response)
-  * [x] [Mass Flow Controller](https://www.coleparmer.com/p/masterflex-mass-flowmeter-controllers-for-gas/43456)
+  * [x] [Mass Flow Controller](https://www.alicat.com/models/mc-series-gas-mass-flow-controllers/)
   * [x] [DC Power Supply](https://www.gwinstek.com/en-global/products/detail/GPD-Series)
   * [ ] Temperature Controller/Chamber
   * [ ] [KTA-223](https://oceancontrols.com.au/KTA-223.html) and [KTA-223](https://oceancontrols.com.au/KTA-225.html) Arduino-based DAC
