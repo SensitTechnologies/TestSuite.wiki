@@ -1,9 +1,9 @@
-The gas mixing application (Sensit.App.GasMixer) is a utility for manually mixing gasses with two [Cole-Parmer Mass Flow Controllers for Gas](https://www.coleparmer.com/p/cole-parmer-mass-flow-controllers-for-gas/43456).
+The gas mixing application (Sensit.App.GasMixer) is a utility for manually mixing gasses with two [Alicat MC-Series Gas Mass Flow Controllers](https://www.alicat.com/models/mc-series-gas-mass-flow-controllers/).
 
 # User Manual
 
 ## Hardware
-Cole-Parmer mass flow controllers use a standard serial port to communicate, and you need two of them (because you're using two mass flow controllers to mix gasses). No other hardware is required.
+Alicat mass flow controllers use a standard serial port to communicate, and you need two of them (because you're using two mass flow controllers to mix gasses). No other hardware is required.
 
 ## Theory
 To obtain a gas with a desired concentration, sometimes it is desired to mix two gasses together.  In this situation, one gas we wish to measure is called the "analyte," and the gas we wish to dilute with is called the "diluent".  Using two mass flow controllers, we can control the amount of gas flowing from a bottle of analyte and a bottle of diluent and get the desired concentration with reasonable accuracy.
